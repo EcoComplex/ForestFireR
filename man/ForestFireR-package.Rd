@@ -39,6 +39,7 @@ Useful links:
 \itemize{
   \item \url{https://github.com/EcoComplex/ForestFireR}
   \item \url{https://EcoComplex.github.io/ForestFireR/}
+  \item \doi{10.5281/zenodo.23741847}
   \item Report bugs at \url{https://github.com/EcoComplex/ForestFireR/issues}
 }
 

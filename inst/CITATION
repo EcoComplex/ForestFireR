@@ -13,7 +13,7 @@ bibentry(
 
 bibentry(
   bibtype  = "Unpublished",
-  title    = "Dynamics of invasion in forest-fire models",
+  title    = "Fire-driven alternative stable states in forest invasions: the role of initial extent and spatial arrangement",
   author   = c(person("Leonardo A.", "Saravia"),
                person("Rebeca", "de la Fuente")),
   year     = "2026",

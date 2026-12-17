@@ -183,8 +183,9 @@ exceed the requested \code{T}, by a wide margin when the total rate is low.
 }
 
 \references{
-Saravia, L.A. and de la Fuente, R. Dynamics of invasion in forest-fire
-models (manuscript). Analysis code:
+Saravia, L.A. and de la Fuente, R. Fire-driven alternative stable states
+in forest invasions: the role of initial extent and spatial arrangement
+(manuscript). Analysis code:
 \url{https://github.com/EcoComplex/InvasionForestFiresBistability}.
 
 Gillespie, D.T. (1977) Exact stochastic simulation of coupled chemical
