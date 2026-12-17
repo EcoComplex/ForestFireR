@@ -49,6 +49,8 @@ Useful links:
 
 - <https://EcoComplex.github.io/ForestFireR/>
 
+- [doi:10.5281/zenodo.23741847](https://doi.org/10.5281/zenodo.23741847)
+
 - Report bugs at <https://github.com/EcoComplex/ForestFireR/issues>
 
 ## Author

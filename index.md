@@ -161,7 +161,8 @@ citation("ForestFireR")
 ```
 
 The package implements the model analysed in Saravia, L.A. and de la
-Fuente, R., *Dynamics of invasion in forest-fire models* (manuscript;
+Fuente, R., *Fire-driven alternative stable states in forest invasions:
+the role of initial extent and spatial arrangement* (manuscript;
 analysis code at
 <https://github.com/EcoComplex/InvasionForestFiresBistability>). Cite
 the package for the implementation and the article for the model.

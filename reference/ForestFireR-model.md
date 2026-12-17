@@ -207,8 +207,9 @@ of the pair-correlation landscape generators of Hiebeler (2000).
 
 ## References
 
-Saravia, L.A. and de la Fuente, R. Dynamics of invasion in forest-fire
-models (manuscript). Analysis code:
+Saravia, L.A. and de la Fuente, R. Fire-driven alternative stable states
+in forest invasions: the role of initial extent and spatial arrangement
+(manuscript). Analysis code:
 <https://github.com/EcoComplex/InvasionForestFiresBistability>.
 
 Gillespie, D.T. (1977) Exact stochastic simulation of coupled chemical

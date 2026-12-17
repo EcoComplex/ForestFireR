@@ -9,7 +9,7 @@
 ## Citation
 
 Source:
-[`inst/CITATION`](https://github.com/EcoComplex/ForestFireR/blob/v0.9.0/inst/CITATION)
+[`inst/CITATION`](https://github.com/EcoComplex/ForestFireR/blob/main/inst/CITATION)
 
 Saravia L, de la Fuente R (2026). *ForestFireR: Spatial and Mean-Field
 Forest-Fire Invasion Model*.
@@ -25,12 +25,13 @@ R package version 0.9.0, <https://github.com/EcoComplex/ForestFireR>.
       url = {https://github.com/EcoComplex/ForestFireR},
     }
 
-Saravia L, de la Fuente R (2026). “Dynamics of invasion in forest-fire
-models.” Manuscript,
+Saravia L, de la Fuente R (2026). “Fire-driven alternative stable states
+in forest invasions: the role of initial extent and spatial
+arrangement.” Manuscript,
 <https://github.com/EcoComplex/InvasionForestFiresBistability>.
 
     @Unpublished{,
-      title = {Dynamics of invasion in forest-fire models},
+      title = {Fire-driven alternative stable states in forest invasions: the role of initial extent and spatial arrangement},
       author = {Leonardo A. Saravia and Rebeca {de la Fuente}},
       year = {2026},
       note = {Manuscript},
